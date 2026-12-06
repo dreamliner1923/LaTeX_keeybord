@@ -7,9 +7,11 @@ iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 
 전자기학 · 미적분학에서 자주 쓰는 기호가 앞 페이지에 있다. ChatGPT · Claude 에 수식을 물을 때
 ε, ∫, Φ 를 일일이 검색해 붙여 넣지 않으려고 만들었다.
 
+### 👉 바로 쓰기: **https://dreamliner1923.github.io/html_LaTeX_in_keeybord/**
+
 ## 쓰는 법
 
-- 웹으로 열기: GitHub Pages 주소(저장소 설정에서 켠 경우) 또는 `index.html` 을 브라우저로 열기.
+- 웹으로 열기: 위 주소(GitHub Pages) 또는 `index.html` 을 브라우저로 열기.
   `index.html` 을 더블클릭해 `file://` 로 열어도 동작한다(오프라인 캐시 · 설치만 빠진다).
 - 앱처럼 설치(오프라인에서도 열림)
   - iPhone · iPad (Safari): 공유 › **홈 화면에 추가**
