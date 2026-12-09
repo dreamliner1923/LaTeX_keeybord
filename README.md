@@ -9,6 +9,37 @@ iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 
 
 ### 👉 바로 쓰기: **https://dreamliner1923.github.io/html_LaTeX_in_keeybord/**
 
+## 왜 만들었나
+
+<img src="docs/why-1-textbook.png" width="420" alt="교재 속 적분식">
+
+교재나 강의 자료에서 이런 식을 보면서 AI 에게 질문하려면 식을 옮겨 적어야 한다.
+그런데 간단한 적분식도 키보드로 치기 어렵고, 벡터 · 적분 기호를 말로 풀어 쓰기도 어렵다.
+
+- **캡처해서 올리기** — 식마다 잘라 올리는 게 귀찮고, 휴대폰 화면을 통째로 찍어 올리면 그림 한 장이
+  Claude 기준 최대 1,568 토큰(고해상도 모델은 최대 4,784 토큰)을 쓴다. 같은 식을 LaTeX 한 줄로 보내면 수십 토큰이다.
+  ([Claude 문서 — 이미지는 28×28 픽셀 조각마다 1토큰](https://platform.claude.com/docs/en/build-with-claude/vision))
+- **손글씨 사진** — 쓰고, 찍고, 올리는 과정이 번거롭다.
+- **스토어 앱** — 비슷한 앱이 있긴 한데, 내가 써 본 것은 광고가 붙고 수식이 길어지면 유료였다.
+
+그래서 **버튼을 눌러 수식을 만들면 LaTeX 가 저절로 만들어지는** 간단한 HTML 을 만들었다.
+(사진 · 손글씨를 읽어 주는 기능은 아니다. 보면서 버튼으로 옮겨 적는 도구다.)
+
+<p>
+<img src="docs/why-2-app.png" width="300" alt="이 앱으로 만든 식과 LaTeX 원문">
+&nbsp;&nbsp;
+<img src="docs/why-3-ask-ai.png" width="300" alt="복사한 LaTeX 로 AI 에 질문">
+</p>
+
+포인트는 네 가지다.
+
+- **설치 없이** — 웹 주소만 열면 된다. 컴퓨터 · 아이패드 · 휴대폰 어디서나 같다.
+- **인터넷 없이** — 한 번 열어 둔 뒤에는 오프라인에서도 열린다.
+  (Safari 는 오래 안 쓴 사이트의 저장 데이터를 지울 수 있어서, 자주 쓰면 아래처럼 홈 화면에 추가해 두는 게 확실하다 —
+  [WebKit 블로그](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/))
+- **광고 없이 · 무료로** — 광고도, 결제도, 계정도 없다.
+- **필요하면 앱처럼** — 브라우저의 *Add to Home Screen (홈 화면에 추가)* 로 아이콘을 만들면 앱처럼 열린다. 방법은 아래.
+
 ## 쓰는 법
 
 - 웹으로 열기: 위 주소(GitHub Pages) 또는 `index.html` 을 브라우저로 열기.
