@@ -448,12 +448,14 @@
       ? [fnKeys.filter(function (id) { return QUICK_OPERATORS.indexOf(id) < 0 && id !== 'act.backspace'; }),
          fnKeys.filter(function (id) { return QUICK_OPERATORS.indexOf(id) >= 0 || id === 'act.backspace'; })]
       : [fnKeys];
-    fnRows.forEach(function (ids) {
+    fnRows.forEach(function (ids, rowIndex) {
       var fn = h('div', { class: 'row' });
+      // 두 줄일 때 아랫줄(⌫ 가 있는 줄)은 1.3배 높이 — ⌫ 를 위아래로도 크게 (2026-12-09 사용자 요청).
+      var rowH = kh * 0.85 * (fnRows.length > 1 && rowIndex === 1 ? 1.3 : 1);
       ids.forEach(function (id) {
         var key = LK.Catalog.key(id);
         if (!key) return;
-        var b = keyButton(key, { height: kh * 0.85, prominent: QUICK_OPERATORS.indexOf(id) < 0,
+        var b = keyButton(key, { height: rowH, prominent: QUICK_OPERATORS.indexOf(id) < 0,
           spaceCursorDrag: o.spaceCursorDrag, onPress: press });
         if (fnRows.length > 1 && id === 'act.backspace') b.style.flexGrow = '2';   // ⌫ 를 두 칸 폭으로
         fn.appendChild(b);
@@ -1558,7 +1560,7 @@
         var available = Math.max(total - chrome, 120);
         var rows = Math.max(kbModel.currentPage().rows.length, 1);
         var two = kbModel.layout().columns <= 7;   // 기능 줄이 두 줄이면 그만큼 더 뺀다
-        var hgt = (available - 4 * (rows + 3 + (two ? 1 : 0))) / (rows + 1.65 + (two ? 0.85 : 0));
+        var hgt = (available - 4 * (rows + 3 + (two ? 1 : 0))) / (rows + 1.65 + (two ? 0.85 * 1.3 : 0));
         return Math.min(Math.max(hgt, 34), (isPad ? 42 : 38) * 1.8);
       }
       kbPad = new Keypad(function () { return kbModel; }, { keyHeight: keyHeight() });
