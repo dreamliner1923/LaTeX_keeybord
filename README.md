@@ -1,4 +1,4 @@
-# LaTeX 수식 키보드 — 웹판 (`html_LaTeX_in_keeybord`)
+# LaTeX 수식 키보드 — 웹판 (`LaTeX_in_keeybord`)
 
 수식을 버튼으로 눌러 만들고, `$…$` LaTeX 원문이나 PNG 그림으로 복사하는 웹 앱.
 iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 옮긴 것이다.
@@ -7,7 +7,7 @@ iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 
 전자기학 · 미적분학에서 자주 쓰는 기호가 앞 페이지에 있다. ChatGPT · Claude 에 수식을 물을 때
 ε, ∫, Φ 를 일일이 검색해 붙여 넣지 않으려고 만들었다.
 
-### 👉 바로 쓰기: **https://dreamliner1923.github.io/html_LaTeX_in_keeybord/**
+### 👉 바로 쓰기: **https://dreamliner1923.github.io/LaTeX_in_keeybord/**
 
 ## 왜 만들었나
 
@@ -56,7 +56,7 @@ iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 
 
 ### iPhone · iPad — Safari
 
-1. Safari 로 **https://dreamliner1923.github.io/html_LaTeX_in_keeybord/** 를 연다.
+1. Safari 로 **https://dreamliner1923.github.io/LaTeX_in_keeybord/** 를 연다.
 2. **공유** 메뉴를 연다.
 3. **Add to Home Screen (홈 화면에 추가)** 을 누른다.
 4. 이름을 확인하고 **추가** → 홈 화면의 `LaTeX 수식` 아이콘으로 연다.
@@ -152,5 +152,3 @@ npm test        # 31개 — 선택 · 읽어 들이기 왕복 · 검색 · 키 �
 - 브라우저 · OS 가 예약한 단축키(예: Chrome 의 `Ctrl+Shift+C` 개발자 도구)는 페이지가 가로채지 못할 수 있다. 메뉴(⋯)에서도 같은 동작을 할 수 있다.
 - 아주 긴 수식(커서 자리 48개 초과)은 눌러서 커서 옮기기가 맨 바깥 줄까지만 된다. `←` `→` `⇥` 로 들어간다.
 - 실제 Safari(iPhone · iPad) · Firefox 실기 확인은 아직 하지 않았다. Chrome 으로 iPhone · iPad · 안드로이드 화면 크기와 터치를 흉내 내 확인했다.
-
-`Code_` · `html_` 로 시작하는 파일 · 폴더는 Claude Code 가 만든 것이다.
