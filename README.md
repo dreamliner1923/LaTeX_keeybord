@@ -1,13 +1,13 @@
-# LaTeX 수식 키보드 — 웹판 (`LaTeX_in_keeybord`)
+# LaTeX 수식 키보드 — 웹판 (`LaTeX_keeybord`)
 
 수식을 버튼으로 눌러 만들고, `$…$` LaTeX 원문이나 PNG 그림으로 복사하는 웹 앱.
-iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 옮긴 것이다.
+iOS/macOS 용 SwiftUI 앱(`LaTeX_keeybord`)을 HTML · CSS · JavaScript 로 옮긴 것이다.
 설치 없이 브라우저에서 돌아가고, iPhone · iPad · Mac · Windows · 안드로이드에서 같은 파일로 쓴다.
 
 전자기학 · 미적분학에서 자주 쓰는 기호가 앞 페이지에 있다. ChatGPT · Claude 에 수식을 물을 때
 ε, ∫, Φ 를 일일이 검색해 붙여 넣지 않으려고 만들었다.
 
-### 👉 바로 쓰기: **https://dreamliner1923.github.io/LaTeX_in_keeybord/**
+### 👉 바로 쓰기: **https://dreamliner1923.github.io/LaTeX_keeybord/**
 
 ## 왜 만들었나
 
@@ -56,7 +56,7 @@ iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 
 
 ### iPhone · iPad — Safari
 
-1. Safari 로 **https://dreamliner1923.github.io/LaTeX_in_keeybord/** 를 연다.
+1. Safari 로 **https://dreamliner1923.github.io/LaTeX_keeybord/** 를 연다.
 2. **공유** 메뉴를 연다.
 3. **Add to Home Screen (홈 화면에 추가)** 을 누른다.
 4. 이름을 확인하고 **추가** → 홈 화면의 `LaTeX 수식` 아이콘으로 연다.
