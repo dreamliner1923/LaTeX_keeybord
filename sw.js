@@ -1,5 +1,5 @@
 /* 오프라인 캐시 — 한 번 열면 인터넷 없이도 열린다. 파일을 바꾸면 VERSION 을 올릴 것. */
-var VERSION = 'lk-v4';
+var VERSION = 'lk-v5';
 var FILES = [
   './', 'index.html', 'css/app.css', 'js/data.js', 'js/core.js', 'js/render.js', 'js/app.js',
   'vendor/mathjax/tex-svg-full.js', 'manifest.webmanifest',

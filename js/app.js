@@ -431,6 +431,8 @@
     Array.prototype.splice.apply(ids, [at < 0 ? ids.length : at, 0].concat(extra));
     return ids;
   };
+  /** 휴대폰 배열(7열)이면 기능 줄을 두 줄로. */
+  Keypad.prototype.twoRowFunction = function () { return this.getModel().layout().columns <= 7; };
   Keypad.prototype.render = function () {
     var m = this.getModel(), o = this.opts, kh = o.keyHeight, self = this;
     var press = function (id) { m.press(id); };
@@ -439,14 +441,25 @@
     var tabsScroll = el.querySelector('.tabs') ? el.querySelector('.tabs').scrollLeft : 0;
     el.innerHTML = '';
 
-    // 기능 줄
-    var fn = h('div', { class: 'row' });
-    this.functionRowKeys().forEach(function (id) {
-      var key = LK.Catalog.key(id);
-      if (key) fn.appendChild(keyButton(key, { height: kh * 0.85, prominent: QUICK_OPERATORS.indexOf(id) < 0,
-        spaceCursorDrag: o.spaceCursorDrag, onPress: press }));
+    // 기능 줄. 휴대폰(7열 배열)은 두 줄로 나눈다 — 윗줄 = 지우기·이동·복사·내보내기,
+    // 아랫줄 = + − × = 와 ⌫. 한 줄에 12개를 넣으면 ⌫ 가 손가락보다 작아진다 (2026-12-09 사용자 요청).
+    var fnKeys = this.functionRowKeys();
+    var fnRows = this.twoRowFunction()
+      ? [fnKeys.filter(function (id) { return QUICK_OPERATORS.indexOf(id) < 0 && id !== 'act.backspace'; }),
+         fnKeys.filter(function (id) { return QUICK_OPERATORS.indexOf(id) >= 0 || id === 'act.backspace'; })]
+      : [fnKeys];
+    fnRows.forEach(function (ids) {
+      var fn = h('div', { class: 'row' });
+      ids.forEach(function (id) {
+        var key = LK.Catalog.key(id);
+        if (!key) return;
+        var b = keyButton(key, { height: kh * 0.85, prominent: QUICK_OPERATORS.indexOf(id) < 0,
+          spaceCursorDrag: o.spaceCursorDrag, onPress: press });
+        if (fnRows.length > 1 && id === 'act.backspace') b.style.flexGrow = '2';   // ⌫ 를 두 칸 폭으로
+        fn.appendChild(b);
+      });
+      el.appendChild(fn);
     });
-    el.appendChild(fn);
 
     // 탭 줄
     var tabs = h('div', { class: 'tabs', style: 'height:' + (kh * 0.8) + 'px' });
@@ -1544,7 +1557,8 @@
         var chrome = 22 + 2 + composeH + 44;
         var available = Math.max(total - chrome, 120);
         var rows = Math.max(kbModel.currentPage().rows.length, 1);
-        var hgt = (available - 4 * (rows + 3)) / (rows + 1.65);
+        var two = kbModel.layout().columns <= 7;   // 기능 줄이 두 줄이면 그만큼 더 뺀다
+        var hgt = (available - 4 * (rows + 3 + (two ? 1 : 0))) / (rows + 1.65 + (two ? 0.85 : 0));
         return Math.min(Math.max(hgt, 34), (isPad ? 42 : 38) * 1.8);
       }
       kbPad = new Keypad(function () { return kbModel; }, { keyHeight: keyHeight() });
