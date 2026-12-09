@@ -1,7 +1,7 @@
 # LaTeX 수식 키보드 — 웹판 (`LaTeX_keeybord`)
 
 수식을 버튼으로 눌러 만들고, `$…$` LaTeX 원문이나 PNG 그림으로 복사하는 웹 앱.
-iOS/macOS 용 SwiftUI 앱(`LaTeX_keeybord`)을 HTML · CSS · JavaScript 로 옮긴 것이다.
+iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 옮긴 것이다.
 설치 없이 브라우저에서 돌아가고, iPhone · iPad · Mac · Windows · 안드로이드에서 같은 파일로 쓴다.
 
 전자기학 · 미적분학에서 자주 쓰는 기호가 앞 페이지에 있다. ChatGPT · Claude 에 수식을 물을 때
