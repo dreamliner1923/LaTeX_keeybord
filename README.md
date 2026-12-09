@@ -12,11 +12,40 @@ iOS/macOS 용 SwiftUI 앱(`LaTeX_in_keeybord`)을 HTML · CSS · JavaScript 로 
 ## 쓰는 법
 
 - 웹으로 열기: 위 주소(GitHub Pages) 또는 `index.html` 을 브라우저로 열기.
-  `index.html` 을 더블클릭해 `file://` 로 열어도 동작한다(오프라인 캐시 · 설치만 빠진다).
-- 앱처럼 설치(오프라인에서도 열림)
-  - iPhone · iPad (Safari): 공유 › **홈 화면에 추가**
-  - 안드로이드 (Chrome): ⋮ › **홈 화면에 추가 / 앱 설치**
-  - PC (Chrome · Edge): 주소창 오른쪽의 설치 아이콘
+- `index.html` 을 더블클릭해 `file://` 로 열어도 동작한다(오프라인 캐시 · 설치만 빠진다).
+
+## 설치 없이 앱처럼 쓰기 (홈 화면에 추가)
+
+이 앱은 **App Store · Play 스토어에서 받는 앱이 아니라 웹 페이지(HTML)** 다. 설치 파일도, 계정도, 권한 허락도 필요 없다.
+그런데 브라우저의 **홈 화면에 추가** 를 한 번 해 두면 진짜 앱처럼 쓸 수 있다.
+
+- 홈 화면 아이콘을 누르면 주소창 · 탭 없이 **앱처럼 전체 화면**으로 열린다.
+- 한 번 열어 둔 뒤에는 **인터넷 없이도** 열린다 (오프라인 캐시).
+- 지우고 싶으면 홈 화면 아이콘만 지우면 된다.
+
+### iPhone · iPad — Safari
+
+1. Safari 로 **https://dreamliner1923.github.io/html_LaTeX_in_keeybord/** 를 연다.
+2. **공유** 메뉴를 연다.
+3. **Add to Home Screen (홈 화면에 추가)** 을 누른다.
+4. 이름을 확인하고 **추가** → 홈 화면의 `LaTeX 수식` 아이콘으로 연다.
+
+<img src="docs/safari-add-to-home-screen.png" width="300" alt="Safari 공유 메뉴의 Add to Home Screen">
+
+### iPhone · iPad — Chrome
+
+1. Chrome 으로 같은 주소를 연다.
+2. 주소창 오른쪽의 **공유** 버튼을 누른다.
+3. 메뉴를 아래로 내려 **Add to Home Screen (홈 화면에 추가)** 을 누른다.
+
+### 안드로이드 — Chrome
+
+1. Chrome 으로 같은 주소를 연다.
+2. 오른쪽 위 **⋮** › **홈 화면에 추가** (또는 **앱 설치**) 를 누른다.
+
+### PC — Chrome · Edge
+
+주소창 오른쪽의 **설치** 아이콘(모니터에 ↓ 모양)을 누르면 별도 창 앱으로 설치된다.
 
 ## 화면
 
